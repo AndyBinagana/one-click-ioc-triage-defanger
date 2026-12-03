@@ -1,0 +1,8 @@
+{
+  "name": "One-Click IOC Triage & Defanger",
+  "description": "Hybrid SOC triage and IOC defanging workbench combining deterministic Python extraction, OPSEC log sanitization, passive VirusTotal & AbuseIPDB enrichment, and Gemini AI reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
